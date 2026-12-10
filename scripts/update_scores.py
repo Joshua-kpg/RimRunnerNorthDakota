@@ -545,6 +545,14 @@ def main():
     ledger = json.load(open(args.ledger)) if os.path.exists(args.ledger) else {"finals": {}}
     ledger.setdefault("finals", {})
     before_ledger = json.dumps(ledger, sort_keys=True)
+    # North Dakota: pinned contest -> team overrides (data/contest_team_overrides.json, e.g. Minot North games MaxPreps files under Minot).
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import contest_team_overrides as _cto
+    _ov = _cto.load(os.path.join(os.path.dirname(os.path.abspath(args.ledger)), "contest_team_overrides.json"))
+    _slug2mp = {t["id"]: t["maxprepsId"] for t in site.teams}
+    if _ov:
+        _n = _cto.apply_games(site.games, _ov) + _cto.apply_ledger(ledger, _slug2mp, _ov)
+        log(f"contest team overrides: {len(_ov)} pinned contests, {_n} schedule/ledger sides moved")
     http = Http(args.delay, args.cache_dir, args.replay_dir, args.reuse_cache)
     log(f"RimRunnerNorthDakota nightly scores: window {daterange(args.end, args.days)[0]}..{args.end} "
         f"(source {args.source}); {len(site.teams)} teams, {len(site.games)} games, season start {site.season_start}")
@@ -556,12 +564,16 @@ def main():
     try:
         if not args.offline:
             finals = collect(site, ledger, args, http)
+            if _ov:
+                _cto.apply_finals(finals, _slug2mp, _ov)
             c = merge(site, ledger, finals)
             log(f"merge: {c}")
             verify_new(site, ledger, http, args, args.verify_budget)
     except Blocked as b:
         log(f"BLOCKED: {b}. Stopping MaxPreps requests for this run (no workaround attempted). Applying what we already have.")
         rc = 3
+    if _ov:   # contest team overrides again: verify_new can rewrite a ledger entry's team ids from the team page
+        _cto.apply_games(site.games, _ov); _cto.apply_ledger(ledger, _slug2mp, _ov)
     stats = apply(site, ledger)
     log(f"apply: {stats}; ledger finals {len(ledger['finals'])}")
     new_html = site.render()

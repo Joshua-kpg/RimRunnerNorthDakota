@@ -1,0 +1,97 @@
+{
+ "about": "Pinned contest -> team overrides keyed by MaxPreps contest id. MaxPreps files these Minot North games under the Minot (Magicians) id; the Western Dakota Association schedule pages (wdasports.org/teams/boys-basketball/minot, .../minot-north, saved northdakota/sources/wda_1210/) confirm each one is Minot North. Applied by repo/scripts/update_scores.py (nightly) and northdakota/scripts/build_site.py (rebuild / re-pull). from/to are site team ids.",
+ "source": "WDA schedule pages fetched 2026-12-10 (sources/wda_1210/)",
+ "contests": {
+  "9dff9586-a115-4519-b820-4f6786046e64": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2026-12-04",
+   "game": "Grand Forks Central vs Minot North",
+   "why": "WDA Minot North: 12/04/26 7:15 pm @ Grand Forks Central, L 61-62"
+  },
+  "17c0a1cb-2e76-4115-a1cb-503bcb35ba12": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2026-12-11",
+   "game": "Minot North vs Turtle Mountain Community",
+   "why": "WDA Minot North: 12/11/26 7:15 pm TMCHS (Belcourt)"
+  },
+  "98699f49-fdf6-4bd0-a94e-3ec1c0c69a38": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2026-12-18",
+   "game": "Dickinson vs Minot North",
+   "why": "WDA Minot North: 12/18/26 8:30 pm @ Dickinson"
+  },
+  "8440c8b6-0e8b-48e4-976b-3126e9c2fe96": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2026-12-22",
+   "game": "Minot North vs Mandan",
+   "why": "WDA Minot North: 12/22/26 7:45 pm Mandan"
+  },
+  "ab168478-8445-48ed-bf8d-2e70ea01cc30": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2026-12-30",
+   "game": "Minot North vs Devils Lake",
+   "why": "WDA Minot North: 12/30/26 1:30 pm Devils Lake"
+  },
+  "1c0751e6-764b-45f5-ba70-9d867523e735": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2026-12-31",
+   "game": "Shiloh Christian vs Minot North",
+   "why": "WDA Minot North: 12/31/26 5:30 pm @ Shiloh Christian"
+  },
+  "4b4683a2-6afc-4c25-8bd1-91b5fff96669": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2027-01-12",
+   "game": "Bismarck St. Mary's vs Minot North",
+   "why": "WDA Minot North: 01/12/27 7:45 pm @ St. Mary's"
+  },
+  "6745e720-3f27-441a-b11a-ea57cbc05bb4": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2027-01-15",
+   "game": "Minot North vs Bismarck",
+   "why": "WDA Minot North: 01/15/27 7:45 pm Bismarck"
+  },
+  "793a6521-b904-4ae2-a7b1-45b8bb74f30c": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2027-01-19",
+   "game": "Jamestown vs Minot North",
+   "why": "WDA Minot North: 01/19/27 7:45 pm @ Jamestown"
+  },
+  "ccd3a6ce-4c7f-45a2-9037-e7694c1053c2": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2027-02-02",
+   "game": "Mandan vs Minot North",
+   "why": "WDA Minot North: 02/02/27 7:30 pm @ Mandan"
+  },
+  "adc1e391-a171-4612-8c7f-2b9c1deb1f9b": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2027-02-05",
+   "game": "Minot North vs Bismarck St. Mary's",
+   "why": "WDA Minot North: 02/05/27 7:45 pm St. Mary's"
+  },
+  "a5dfbb07-3449-4b27-aa4e-8b749f791f0c": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2027-02-16",
+   "game": "Minot North vs Jamestown",
+   "why": "WDA Minot North: 02/16/27 7:45 pm Jamestown"
+  },
+  "11b2c7ea-5367-49e0-a080-c200b629bb9d": {
+   "from": "minot",
+   "to": "minot-north",
+   "date": "2027-02-19",
+   "game": "Bismarck vs Minot North",
+   "why": "WDA Minot North: 02/19/27 7:45 pm @ Bismarck"
+  }
+ }
+}
