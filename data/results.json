@@ -135,6 +135,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "49ca6aeb-d901-45cc-a609-6ddc3f3be8ee": {
+   "awayMp": "44559f7f-091d-4b81-8642-589fad4df6ef",
+   "awayScore": 69,
+   "date": "2026-12-12",
+   "forfeit": false,
+   "gameId": "nd26-0045",
+   "homeMp": "d365cc2b-e44e-4443-8e70-1e9cda3e5a37",
+   "homeScore": 58,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "4a1411ca-173c-4d04-b50b-63885838df08": {
    "awayMp": "ac6728a8-8211-4358-89c2-0a215d1ea047",
    "awayScore": 67,
