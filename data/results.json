@@ -1881,11 +1881,14 @@
    "awayScore": 53,
    "date": "2026-12-18",
    "forfeit": false,
+   "gameId": "nd26-x028",
+   "gameType": "non-conference",
    "homeMp": "f769ec86-4eb2-43d9-b831-11b23437cf39",
    "homeScore": 63,
-   "neutral": null,
+   "neutral": false,
    "source": "scores-page",
-   "state": "pending",
+   "state": "applied",
+   "verified": true,
    "winner": "home"
   },
   "ea1d74da-3f83-4f7e-a3e1-8e590c546666": {
